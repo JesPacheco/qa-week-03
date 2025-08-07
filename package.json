@@ -1,0 +1,11 @@
+{
+  "name": "test-unit",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "vitest"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  }
+}
